@@ -46,13 +46,9 @@ public class ConsignmentShipping {
 
     public static void main(String[] args) {
 
-        // Sample input
-        List<Integer> quantity = Arrays.asList(1, 4, 4,5);
+        List<Integer> quantity = Arrays.asList(1, 4, 4);
 
-        // Call method
         long result = getMinimumOperations(quantity);
-
-        // Print output
-        System.out.println("Minimum Operations: " + result);
+        System.out.println(result); // 1
     }
 }

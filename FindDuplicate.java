@@ -2,7 +2,7 @@ package CodingPractice;
 
 import java.util.*;
 
-class Solution {
+public class FindDuplicate {
 
     public boolean containsDuplicate(int[] nums) {
 
@@ -17,5 +17,10 @@ class Solution {
         }
 
         return false;
+    }
+
+    public static void main(String[] args) {
+        int[] numbers = {1, 2, 3, 1};
+        System.out.println(new FindDuplicate().containsDuplicate(numbers)); // true
     }
 }

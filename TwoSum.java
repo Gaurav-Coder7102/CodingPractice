@@ -2,8 +2,9 @@ package CodingPractice;
 
 import java.util.HashMap;
 import java.util.Map;
+import java.util.Arrays;
 
-class TwoSum {
+public class TwoSum {
     public int[] twoSum(int[] nums, int target) {
 
         Map<Integer, Integer> map = new HashMap<>();
@@ -23,4 +24,8 @@ class TwoSum {
 
     }
 
+    public static void main(String[] args) {
+        int[] result = new TwoSum().twoSum(new int[] {2, 7, 11, 15}, 9);
+        System.out.println(Arrays.toString(result)); // [0, 1]
+    }
 }

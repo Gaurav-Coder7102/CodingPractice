@@ -1,13 +1,14 @@
 package CodingPractice;
 
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.HashMap;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
 
-class BitPattern {
+public class BitPattern {
   
 
 public static List<String> bitPattern(List<Integer> num) {
@@ -40,9 +41,9 @@ public static List<String> bitPattern(List<Integer> num) {
 
 
 public static void main(String[] args) {
-    List<Integer> num = List.of(1, 2, 1, 3, 1);
+    List<Integer> num = Arrays.asList(1, 2, 1, 3, 1);
     List<String> result = bitPattern(num);
-    System.out.println(result); 
+    System.out.println(result); // [00101, 10100]
 
 }
 }
