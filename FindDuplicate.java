@@ -3,7 +3,7 @@ package CodingPractice;
 import java.util.*;
 
 public class FindDuplicate {
-
+//Done
     public boolean containsDuplicate(int[] nums) {
 
         Set<Integer> set = new HashSet<>();

@@ -7,30 +7,21 @@ public class ConsignmentShipping {
     public static long getMinimumOperations(List<Integer> quantity) {
 
         int n = quantity.size();
-        long total = 0;
-
-
-        
+        long total = 0;        
         // Calculate total quantity
         for (int q : quantity) {
             total += q;
         }
-
         long prefix = 0;
         long best = Long.MAX_VALUE;
-
         // Check all valid split positions (1 to n-1)
         int i = 0;
-
         for (int q : quantity) {
-
             // Last element cannot be a split point
             if (i == n - 1) {
                 break;
             }
-
             prefix += q;
-
             // Calculate difference between both consignments
             long diff = Math.abs(2 * prefix - total);
 

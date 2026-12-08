@@ -10,7 +10,8 @@ public class CompareStrings {
         return values[0] + values[1] + values[2];
     }
 
-    public static void main(String[] args) {
+//hhhh  
+  public static void main(String[] args) {
         System.out.println(compareStrings("one", "two", "three")); // onethreetwo
     }
 }

@@ -18,9 +18,41 @@ public class TaskQueue {
         return answer;
     }
 
+
+
+
+
+
+    public static long minCode(
+            List<Integer> batchSize,
+            List<Integer> processingTime,
+            List<Integer> numTasks) {
+
+            Long maxTime=0l;
+            for (int i=0;i<batchSize.size();i++)
+            {
+                long batches=numTasks.get(i)+batchSize.get(i)-1;
+                 System.out.println("batches before division: "+batches);
+
+                batches/=batchSize.get(i);
+
+                System.out.println("batches after division: "+batches);
+
+                long time=batches*processingTime.get(i);
+                System.out.println("time for task "+i+": "+time);
+
+                maxTime=Math.max(maxTime,time);
+                System.out.println("maxTime after task "+i+": "+maxTime);
+            }
+          return maxTime;
+
+            }
+
+
     public static void main(String[] args) {
-        System.out.println(minTime(
+        System.out.println(minCode(
                 Arrays.asList(4, 3), Arrays.asList(6, 5), Arrays.asList(8, 8)));
         // 15
     }
 }
+
